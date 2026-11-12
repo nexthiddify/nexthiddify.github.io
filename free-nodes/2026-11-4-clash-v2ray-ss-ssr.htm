@@ -393,26 +393,6 @@ VPN 加密整个网络流量，代理则只转发特定应用的请求。VPN适�
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 是否支持多订阅源？</h5></div>
-    <div class="panel-body">
-        支持。用户可导入多个订阅 URL，每个订阅源独立管理。通过切换订阅源或合并策略组，可灵活管理节点，实现不同地区或用途的线路分配。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Matsuri 是否支持延迟排序节点？</h5></div>
-    <div class="panel-body">
-        支持。Matsuri 会自动测试节点延迟并按结果排序。用户可快速选择延迟最低或速度最快的节点，提高网络访问速度，尤其适合游戏或视频场景。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 的节点延迟过高怎么办？</h5></div>
-    <div class="panel-body">
-        可通过策略组切换低延迟节点，或调整传输协议和端口。检查服务器网络和防火墙设置，确保网络通畅。必要时可启用 MUX 功能减少短连接延迟，提高整体网络体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 混淆方式如何增强隐蔽性？</h5></div>
-    <div class="panel-body">
-        选择合适混淆方式，如 tls1.2_ticket_auth，可模拟 HTTPS 流量。合理搭配协议和混淆参数，提高节点稳定性和抗封锁能力，确保长期科学上网体验顺畅。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>Clash 的延迟检测如何帮助节点选择？</h5></div>
     <div class="panel-body">
         Clash 会定期测速节点延迟，并根据策略组自动选择延迟最低节点处理流量。可避免访问高延迟或失效节点，提高网页、视频和游戏访问速度及稳定性。<hr />    </div>
@@ -423,9 +403,29 @@ VPN 加密整个网络流量，代理则只转发特定应用的请求。VPN适�
         mKCP 有多个参数如 mtu、tinterval、uplink/downlink 等，可通过降低 mtu 与增大 mtu 重试间隔来适应高丢包场景；启用 FEC 与调整窗口大小能提高容错性，最终需在实际网络环境中逐步调试获得最佳值。<hr />    </div>
 </div>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>Sing-box 精确端口分流如何提升游戏连接？</h5></div>
+    <div class="panel-body">
+        Sing-box 可按端口设置流量分流规则，将游戏流量分配到低延迟节点。结合策略组使用，可保证游戏连接稳定，减少延迟和掉线，提高流畅度和网络体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Matsuri 是否支持延迟排序节点？</h5></div>
+    <div class="panel-body">
+        支持。Matsuri 会自动测试节点延迟并按结果排序。用户可快速选择延迟最低或速度最快的节点，提高网络访问速度，尤其适合游戏或视频场景。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>Mihomo 可以同时管理多少节点？</h5></div>
     <div class="panel-body">
         Mihomo 可以管理大量节点，理论上没有固定上限。通过策略组和节点分类，用户可以轻松管理数百个节点，同时进行测速和自动切换。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>WinXray 是否支持多订阅源？</h5></div>
+    <div class="panel-body">
+        支持。用户可导入多个订阅 URL，每个订阅源独立管理。通过切换订阅源或合并策略组，可灵活管理节点，实现不同地区或用途的线路分配。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>WinXray 的节点延迟过高怎么办？</h5></div>
+    <div class="panel-body">
+        可通过策略组切换低延迟节点，或调整传输协议和端口。检查服务器网络和防火墙设置，确保网络通畅。必要时可启用 MUX 功能减少短连接延迟，提高整体网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>如何在 Nginx 上为 Vmess/WS 配置反向代理与 TLS？</h5></div>
@@ -433,14 +433,14 @@ VPN 加密整个网络流量，代理则只转发特定应用的请求。VPN适�
         在 Nginx 中配置 HTTPS 站点并将特定路径（如 /ray）反向代理到 V2Ray 的 WebSocket 端口，确保 proxy_set_header 设置正确（Host、X-Real-IP 等）。同时使用 certbot 获取并自动续期 TLS 证书以维护安全。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 的协议参数和混淆参数如何配置最安全？</h5></div>
+    <div class="panel-heading"><h5>SSR 混淆方式如何增强隐蔽性？</h5></div>
     <div class="panel-body">
-        选择 AEAD 或协议插件可提升安全性，混淆方式如 tls1.2_ticket_auth 可以模拟正常 HTTPS 流量。合理搭配协议和混淆参数，能够有效抵御 DPI 检测和流量封锁。<hr />    </div>
+        选择合适混淆方式，如 tls1.2_ticket_auth，可模拟 HTTPS 流量。合理搭配协议和混淆参数，提高节点稳定性和抗封锁能力，确保长期科学上网体验顺畅。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Sing-box 精确端口分流如何提升游戏连接？</h5></div>
+    <div class="panel-heading"><h5>SSR 的协议参数和混淆参数如何配置最安全？</h5></div>
     <div class="panel-body">
-        Sing-box 可按端口设置流量分流规则，将游戏流量分配到低延迟节点。结合策略组使用，可保证游戏连接稳定，减少延迟和掉线，提高流畅度和网络体验。    </div>
+        选择 AEAD 或协议插件可提升安全性，混淆方式如 tls1.2_ticket_auth 可以模拟正常 HTTPS 流量。合理搭配协议和混淆参数，能够有效抵御 DPI 检测和流量封锁。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -488,16 +488,16 @@ VPN 加密整个网络流量，代理则只转发特定应用的请求。VPN适�
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-13.htm" title="「10月13日」最高速度20.7M/S，2025年Hiddify Next每天更新免费节点订阅链接">「10月13日」最高速度20.7M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-9-17.htm" title="「9月17日」最高速度20.2M/S，2025年Hiddify Next每天更新免费节点订阅链接">「9月17日」最高速度20.2M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-9-29.htm" title="「9月29日」最高速度22.6M/S，2025年Hiddify Next每天更新免费节点订阅链接">「9月29日」最高速度22.6M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-12-node-share.htm" title="「11月12日」最高速度22.9M/S，2026年Hiddify Next每天更新免费节点订阅链接">「11月12日」最高速度22.9M/S，2026年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-10-11.htm" title="「10月11日」最高速度19.5M/S，2025年Hiddify Next每天更新免费节点订阅链接">「10月11日」最高速度19.5M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-6-clash-node-daily-updates.htm" title="「11月6日」最高速度22.6M/S，2025年Hiddify Next每天更新免费节点订阅链接">「11月6日」最高速度22.6M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-30-clash-node.htm" title="「10月30日」最高速度21.7M/S，2025年Hiddify Next每天更新免费节点订阅链接">「10月30日」最高速度21.7M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-11-3.htm" title="「11月3日」最高速度22.8M/S，2025年Hiddify Next每天更新免费节点订阅链接">「11月3日」最高速度22.8M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-10-27.htm" title="「10月27日」最高速度22.5M/S，2025年Hiddify Next每天更新免费节点订阅链接">「10月27日」最高速度22.5M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-20-free-ssr-subscribe.htm" title="「10月20日」最高速度20.4M/S，2025年Hiddify Next每天更新免费节点订阅链接">「10月20日」最高速度20.4M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-2-free-ssr-subscribe.htm" title="「10月2日」最高速度20.6M/S，2025年Hiddify Next每天更新免费节点订阅链接">「10月2日」最高速度20.6M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-9-3.htm" title="「9月3日」最高速度18.6M/S，2025年Hiddify Next每天更新免费节点订阅链接">「9月3日」最高速度18.6M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-9-8-free-ssr-subscribe.htm" title="「9月8日」最高速度22.1M/S，2025年Hiddify Next每天更新免费节点订阅链接">「9月8日」最高速度22.1M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-9-7.htm" title="「9月7日」最高速度19.2M/S，2025年Hiddify Next每天更新免费节点订阅链接">「9月7日」最高速度19.2M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-windows-2026-11-9.htm" title="「11月9日」最高速度22.5M/S，2026年Hiddify Next每天更新免费节点订阅链接">「11月9日」最高速度22.5M/S，2026年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/shadowrocket-node-2026-10-31.htm" title="「10月31日」最高速度19.7M/S，2025年Hiddify Next每天更新免费节点订阅链接">「10月31日」最高速度19.7M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-28-clash-node.htm" title="「10月28日」最高速度18.6M/S，2025年Hiddify Next每天更新免费节点订阅链接">「10月28日」最高速度18.6M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-10-free-node-subscribe.htm" title="「11月10日」最高速度19.7M/S，2026年Hiddify Next每天更新免费节点订阅链接">「11月10日」最高速度19.7M/S，2026年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-26-clash-node-daily-updates.htm" title="「10月26日」最高速度22.3M/S，2025年Hiddify Next每天更新免费节点订阅链接">「10月26日」最高速度22.3M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -509,13 +509,10 @@ VPN 加密整个网络流量，代理则只转发特定应用的请求。VPN适�
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">5</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">12</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">30</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
-            </li>
-                        <li class="py-2">
-                <h4><span class="badge" style="float: right;">29</span> <a href="/date/2026-09/" title="2026-09 归档">2026-09</a></h4>
+                <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
             </li>
                     </ul>
     </div>
