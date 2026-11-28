@@ -273,6 +273,21 @@ GitHub等技术平台上也有很多用户分享免费V2Ray节点。您可以搜
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>Mihomo 节点分组功能有什么作用？</h5></div>
+    <div class="panel-body">
+        节点可按地区、延迟或用途分类，结合策略组自动分流流量。便于管理大量节点，提高访问速度和连接稳定性，同时优化维护效率，方便用户快速选择最优节点。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>VMess AEAD 加密在高封锁环境的优势？</h5></div>
+    <div class="panel-body">
+        AEAD 加密可防止数据篡改和流量特征泄露，降低被检测风险。在高封锁网络中，保证节点可用性和连接稳定性，同时提升数据传输安全性，确保长期安全访问。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>SSR 的混淆方式如何选择最合适？</h5></div>
+    <div class="panel-body">
+        根据网络环境选择适合的混淆方式，如 tls1.2_ticket_auth 模拟 HTTPS 流量，可隐藏真实特征。结合协议插件使用，可以提高抗封锁能力和节点可用性。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>Potatso Lite 是否支持多节点测试？</h5></div>
     <div class="panel-body">
         Potatso Lite 支持手动测试单个节点延迟，但不支持批量自动测速。用户需逐个连接测试节点性能，或者结合其他客户端获取更全面的测速信息。<hr />    </div>
@@ -288,19 +303,9 @@ GitHub等技术平台上也有很多用户分享免费V2Ray节点。您可以搜
         可通过启用 TLS 加密、使用安全端口（如 443）、结合 WebSocket 或 gRPC 传输方式来提升安全性。同时，避免公开分享 UUID，定期更换节点参数能进一步减少被封风险。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Sing-box 如何保证规则订阅的实时更新？</h5></div>
+    <div class="panel-heading"><h5>V2Ray QUIC 模式在高丢包网络中的优势？</h5></div>
     <div class="panel-body">
-        Sing-box 支持远程规则订阅 URL，可设置定期自动更新频率，如每小时或每天。自动更新保证节点和规则保持最新，减少手动维护，提高访问速度和分流效率。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Mellow TUN 模式如何拦截全局流量？</h5></div>
-    <div class="panel-body">
-        TUN 模式会拦截系统 IP 层的所有流量，实现全局代理。相比 SOCKS5 只影响部分应用，TUN 可以覆盖游戏、视频和浏览器等所有流量，提高科学上网体验的全面性。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Mihomo 节点分组功能有什么作用？</h5></div>
-    <div class="panel-body">
-        节点可按地区、延迟或用途分类，结合策略组自动分流流量。便于管理大量节点，提高访问速度和连接稳定性，同时优化维护效率，方便用户快速选择最优节点。<hr />    </div>
+        QUIC 基于 UDP 协议，支持多路复用和零握手，可减少延迟和丢包。适合视频、游戏和即时通讯等高丢包环境，保证访问稳定性和速度，提高整体体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Surfboard 是否支持应用分流？</h5></div>
@@ -308,19 +313,14 @@ GitHub等技术平台上也有很多用户分享免费V2Ray节点。您可以搜
         支持。Surfboard 可通过策略组和规则文件将不同应用流量分配到指定节点，保证游戏、视频和浏览器流量走最优节点，提高访问速度和网络稳定性。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 的混淆方式如何选择最合适？</h5></div>
+    <div class="panel-heading"><h5>Mellow TUN 模式如何拦截全局流量？</h5></div>
     <div class="panel-body">
-        根据网络环境选择适合的混淆方式，如 tls1.2_ticket_auth 模拟 HTTPS 流量，可隐藏真实特征。结合协议插件使用，可以提高抗封锁能力和节点可用性。<hr />    </div>
+        TUN 模式会拦截系统 IP 层的所有流量，实现全局代理。相比 SOCKS5 只影响部分应用，TUN 可以覆盖游戏、视频和浏览器等所有流量，提高科学上网体验的全面性。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>VMess AEAD 加密在高封锁环境的优势？</h5></div>
+    <div class="panel-heading"><h5>Sing-box 如何保证规则订阅的实时更新？</h5></div>
     <div class="panel-body">
-        AEAD 加密可防止数据篡改和流量特征泄露，降低被检测风险。在高封锁网络中，保证节点可用性和连接稳定性，同时提升数据传输安全性，确保长期安全访问。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray QUIC 模式在高丢包网络中的优势？</h5></div>
-    <div class="panel-body">
-        QUIC 基于 UDP 协议，支持多路复用和零握手，可减少延迟和丢包。适合视频、游戏和即时通讯等高丢包环境，保证访问稳定性和速度，提高整体体验。    </div>
+        Sing-box 支持远程规则订阅 URL，可设置定期自动更新频率，如每小时或每天。自动更新保证节点和规则保持最新，减少手动维护，提高访问速度和分流效率。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -368,16 +368,16 @@ GitHub等技术平台上也有很多用户分享免费V2Ray节点。您可以搜
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/2026-10-16-free-clash.htm" title="「10月16日」最高速度19.3M/S，2025年Hiddify Next每天更新免费节点订阅链接">「10月16日」最高速度19.3M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-28-clash-node.htm" title="「10月28日」最高速度18.6M/S，2025年Hiddify Next每天更新免费节点订阅链接">「10月28日」最高速度18.6M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-6-clash-node-daily-updates.htm" title="「11月6日」最高速度22.6M/S，2025年Hiddify Next每天更新免费节点订阅链接">「11月6日」最高速度22.6M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-16-clash-v2ray-ss-ssr.htm" title="「11月16日」最高速度20.8M/S，2026年Hiddify Next每天更新免费节点订阅链接">「11月16日」最高速度20.8M/S，2026年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-26-free-v2ray.htm" title="「11月26日」最高速度22.2M/S，2026年Hiddify Next每天更新免费节点订阅链接">「11月26日」最高速度22.2M/S，2026年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-20-clash-node-daily-updates.htm" title="「11月20日」最高速度22.7M/S，2026年Hiddify Next每天更新免费节点订阅链接">「11月20日」最高速度22.7M/S，2026年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-11-3.htm" title="「11月3日」最高速度22.8M/S，2025年Hiddify Next每天更新免费节点订阅链接">「11月3日」最高速度22.8M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-21.htm" title="「11月21日」最高速度18M/S，2026年Hiddify Next每天更新免费节点订阅链接">「11月21日」最高速度18M/S，2026年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/shadowrocket-node-2026-11-7.htm" title="「11月7日」最高速度21.9M/S，2025年Hiddify Next每天更新免费节点订阅链接">「11月7日」最高速度21.9M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-ssr-node-2026-11-17.htm" title="「11月17日」最高速度22.2M/S，2026年Hiddify Next每天更新免费节点订阅链接">「11月17日」最高速度22.2M/S，2026年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-10-14-free-ssr-subscribe.htm" title="「10月14日」最高速度19.4M/S，2025年Hiddify Next每天更新免费节点订阅链接">「10月14日」最高速度19.4M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-ssr-node-2026-10-21.htm" title="「10月21日」最高速度18.9M/S，2025年Hiddify Next每天更新免费节点订阅链接">「10月21日」最高速度18.9M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-11-8-node-share.htm" title="「11月8日」最高速度18.3M/S，2026年Hiddify Next每天更新免费节点订阅链接">「11月8日」最高速度18.3M/S，2026年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-10-27.htm" title="「10月27日」最高速度22.5M/S，2025年Hiddify Next每天更新免费节点订阅链接">「10月27日」最高速度22.5M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-11.htm" title="「11月11日」最高速度19.7M/S，2026年Hiddify Next每天更新免费节点订阅链接">「11月11日」最高速度19.7M/S，2026年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-12-node-share.htm" title="「11月12日」最高速度22.9M/S，2026年Hiddify Next每天更新免费节点订阅链接">「11月12日」最高速度22.9M/S，2026年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/shadowrocket-node-2026-10-31.htm" title="「10月31日」最高速度19.7M/S，2025年Hiddify Next每天更新免费节点订阅链接">「10月31日」最高速度19.7M/S，2025年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-10-free-node-subscribe.htm" title="「11月10日」最高速度19.7M/S，2026年Hiddify Next每天更新免费节点订阅链接">「11月10日」最高速度19.7M/S，2026年Hiddify Next每天更新免费节点订阅链接</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -389,7 +389,7 @@ GitHub等技术平台上也有很多用户分享免费V2Ray节点。您可以搜
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">19</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">26</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
